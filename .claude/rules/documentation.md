@@ -52,8 +52,6 @@ and don't embed the preview in it.
 ## Mechanics
 
 - Import doc blocks from `@storybook/addon-docs/blocks`.
-- Sidebar order is set by `storySort.order` in `.storybook/preview.tsx`. It only
-  works when passed through the default export's `parameters`; otherwise
-  Storybook ignores it without warning.
+- Sidebar order is set by `storySorts` in `.storybook/main.ts`.
 - Before you open a PR: `yarn build-storybook` exits 0, every `?path=/docs/` link
   matches an id in `storybook-static/index.json`, and tables render as tables.
