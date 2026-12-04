@@ -59,7 +59,7 @@ const useLightTokens = (brandOption: PaletteOption | string): ColorTokens => {
     textAccentContrast,
 
     // State
-    stateInfo: blue[40],
+    stateInfo: blue[50],
     stateError: red[50],
     stateCaution: orange[50],
     stateSuccess: green[50],

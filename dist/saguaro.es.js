@@ -37,16 +37,16 @@ var a = () => ({
 	return (r * o.r + i * o.g + a * o.b) / s > .62 ? t : n;
 }, u = {
 	blue: {
-		"00": "#EBF9FF",
-		"05": "#D6F3FF",
-		10: "#C2EDFF",
-		20: "#99E0FF",
-		30: "#5CCEFF",
-		40: "#009DE0",
-		50: "#017EB4",
-		60: "#016D9C",
-		70: "#006692",
-		80: "#004267",
+		"00": "#EBF9FE",
+		"05": "#D5F3FE",
+		10: "#B4E7F2",
+		20: "#8DD9F2",
+		30: "#41C8EC",
+		40: "#06AFD4",
+		50: "#007F9D",
+		60: "#007291",
+		70: "#006480",
+		80: "#00475D",
 		90: "#020044"
 	},
 	green: {
@@ -1055,7 +1055,7 @@ var je = (e, t) => p(t) ? {
 		accentStrong1: t[80],
 		accentStrong2: t[90],
 		textAccentContrast: m,
-		stateInfo: n[40],
+		stateInfo: n[50],
 		stateError: c[50],
 		stateCaution: o[50],
 		stateSuccess: r[50],
