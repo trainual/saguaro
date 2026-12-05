@@ -2,14 +2,12 @@
 import React, { useEffect } from 'react';
 import { Preview } from "@storybook/react-vite";
 import { themes } from "storybook/theming";
-import { useDarkMode } from "storybook-dark-mode";
+import { useDarkMode } from "@storybook-community/storybook-dark-mode";
 
 import SaguaroThemeProvider from '../src/lib/components/SaguaroThemeProvider';
 
 import { useColorTokens } from '../src/lib';
 
-// Storybook reads storySort from the default export's parameters, so these
-// must stay attached to `preview` below.
 const parameters = {
   darkMode: {
     // Add overrides here for light theme
@@ -18,19 +16,12 @@ const parameters = {
     // Add overrides here for dark theme
     dark: { ...themes.dark },
   },
-  options: {
-    storySort: {
-      method: 'alphabetical',
-      order: ['Overview', 'Design Tokens', ['Overview', '*'], 'Components', ['Overview', '*']],
-    },
-  },
 };
 
 export const globalTypes = {
   brand: {
     name: "Brand",
     description: "Set the brand color",
-    defaultValue: "purple",
     toolbar: {
       icon: "paintbrush",
       items: [
@@ -63,6 +54,7 @@ export const globalTypes = {
 
 const preview: Preview = {
   parameters,
+  initialGlobals: { brand: "purple" },
   decorators: [
     (Story, context) => {
       const componentStoryTheme =

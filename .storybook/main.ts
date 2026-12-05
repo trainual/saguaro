@@ -2,13 +2,13 @@ import type { StorybookConfig } from '@storybook/react-vite';
 import remarkGfm from 'remark-gfm';
 
 const config: StorybookConfig = {
-  // Keep .mdx first: storySort keeps a category's pages in this order, so
+  // Keep .mdx first: storySorts keeps a category's pages in this order, so
   // its Guide sorts before its stories.
   stories: ['../src/**/*.mdx', '../src/**/*.stories.@(js|jsx|ts|tsx)'],
 
   addons: [
     '@storybook/addon-links',
-    'storybook-dark-mode',
+    '@storybook-community/storybook-dark-mode',
     {
       name: '@storybook/addon-docs',
       options: {
@@ -25,6 +25,7 @@ const config: StorybookConfig = {
   framework: {
     name: '@storybook/react-vite',
     options: {},
-  }
+  },
+  storySorts: [{ method: 'alphabetical', order: ['Overview', 'Design Tokens', ['Overview', '*'], 'Components', ['Overview', '*']] }]
 };
 export default config;
